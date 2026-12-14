@@ -4,11 +4,24 @@ const songs = [
     id: 1,
     title: 'I Go Nowhere',
     artist: 'Dwin',
-    audio: '/music/I_Go _Nowhere.mp3',
+    audio: '/music/I_Go_Nowhere.mp3',
     dedication: 'No matter what life brings, just know that I am not going anywhere.',
     category: 'I Choose to Stay',
     cover: '',
-    lyrics: `You see, I
+    lyrics: `
+    I go nowhere
+This your matter
+Go put me inside trouble
+And that's fine by me
+But you sef you know
+When you call me
+My baby, I go enter
+My moto and show
+Cos I go nowhere
+Cos I go nowhere
+
+
+You see, I
 Waited for this time
 I've been hoping
 For someone
@@ -63,7 +76,7 @@ Eh`,
     id: 2,
     title: 'Forever and for Always',
     artist: 'Shania Twain',
-    audio: '/music/Shania_Twain_-_Forever_And_For_Always__Red_Version___Official_Music_Video_.mp3',
+    audio: '/music/forever-and-for-always.mp3',
     dedication: 'If forever has a sound, I hope it sounds a little like this.',
     category: 'My Favourite Forever',
     cover: '',
@@ -130,7 +143,7 @@ In your arms`,
     id: 3,
     title: 'PLAY IT SAFE',
     artist: 'Caleb Hearn',
-    audio: '/music/Caleb Hearn - PLAY IT SAFE (Lyrics).mp3',
+    audio: '/music/play-it-safe.mp3',
     dedication: 'You make me think differently about life. I want more tomorrows, with you in them.',
     category: 'What You Mean to Me',
     cover: '',
@@ -184,7 +197,7 @@ I play it safe`,
     id: 4,
     title: 'Without Your Love',
     artist: 'Dwin',
-    audio: '/music/Dwin, The Stoic - Without Your Love (Focus Sessions - AktivatedTV) [k_qUuaQ4zp0].mp3',
+    audio: '/music/with-out-your-love.mp3',
     dedication: 'You have become such a beautiful part of my world. Life feels sweeter with your love in it.',
     category: 'All I Need',
     cover: '',
@@ -249,7 +262,7 @@ Without your love`,
     id: 5,
     title: 'Carry You Home',
     artist: 'Alex Warren',
-    audio: '/music/Alex_Warren_-_Carry_You_Home__Official_Video_.mp3',
+    audio: '/music/carry-you-home.mp3',
     dedication: 'No matter where life takes you, I hope you always feel loved, supported and never alone.',
     category: 'A Promise to You',
     cover: '',
